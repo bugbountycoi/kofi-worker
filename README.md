@@ -27,7 +27,7 @@ See [`SETUP.md`](./SETUP.md) for full installation instructions.
 The full Cloudflare Worker implementation is located in:
 
 ```
-/index.js
+/worker.js
 ```
 
 This Worker:
